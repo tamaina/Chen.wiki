@@ -1,1 +1,1 @@
-Chen Wikiの文書は[WFTPL](http://www.wtfpl.net/txt/copying/)の下で利用可能です。
+Chen's Wikiの文書は[WFTPL](http://www.wtfpl.net/txt/copying/)の下で利用可能です。
